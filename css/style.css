@@ -505,3 +505,91 @@ a:hover{
     }
 
 }
+/* ---------- ARTIST STATEMENT ---------- */
+
+.artist-statements{
+
+    margin-top:180px;
+
+}
+
+.artist-statements h2{
+
+    font-size:24px;
+    font-weight:400;
+
+    margin-bottom:60px;
+
+}
+
+.statement-columns{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    gap:160px;
+
+}
+
+.statement-language{
+
+    max-width:420px;
+
+}
+
+.statement-language h3{
+
+    font-size:16px;
+    font-weight:400;
+
+    margin-bottom:24px;
+
+}
+
+.statement-language p{
+
+    line-height:1.8;
+
+}
+
+@media (max-width:900px){
+
+    .statement-columns{
+
+        flex-direction:column;
+
+        gap:80px;
+
+    }
+
+}
+.statement h3{
+
+    font-size:16px;
+    font-weight:400;
+
+    margin-top:40px;
+    margin-bottom:18px;
+
+}
+
+.statement h3:first-child{
+
+    margin-top:0;
+
+}
+
+.statement p{
+
+    max-width:700px;
+    line-height:1.8;
+
+    margin-bottom:40px;
+
+}
+.cv h2{
+
+    margin-bottom:30px;
+
+}
